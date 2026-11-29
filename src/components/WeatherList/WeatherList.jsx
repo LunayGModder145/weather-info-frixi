@@ -1,5 +1,5 @@
 import { v4 as uuidv4 } from 'uuid';
-import WeatherCard from './WeatherCard';
+import WeatherCard from '../WeatherCard/WeatherCard';
 
 const WeatherList = ({ forecast }) => {
   if (!forecast || forecast.length === 0) return null;

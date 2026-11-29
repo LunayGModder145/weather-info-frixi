@@ -1,6 +1,7 @@
-import { useState, useEffect } from 'react'
-import WeatherList from './components/WeatherList';
-import './App.css'
+import { useState, useEffect } from 'react';
+import WeatherForm from './components/WeatherForm/WeatherForm';
+import WeatherList from './components/WeatherList/WeatherList';
+import './App.css';
 
 function App() {
   const [city, setCity] = useState('Madrid');
@@ -18,7 +19,7 @@ function App() {
         const apiKey = import.meta.env.VITE_WEATHER_API_KEY;
         const url = `https://api.openweathermap.org/data/2.5/forecast?q=${encodeURIComponent(
           city
-        )}&units=metric&lang=es&appid=${apiKey}`;                                                                              
+        )}&units=metric&lang=es&appid=${apiKey}`;
 
         const response = await fetch(url);
         if (!response.ok) {
@@ -50,15 +51,11 @@ function App() {
     <main className="app-container">
       <header>
         <h1>Weather Info</h1>
-        <form onSubmit={handleSubmit} className="search-form">
-          <input
-            type="text"
-            placeholder="Busca una ciudad (ej. Sevilla, Tokyo)..."
-            value={inputCity}
-            onChange={(e) => setInputCity(e.target.value)}
-          />
-          <button type="submit">Buscar</button>
-        </form>
+        <WeatherForm
+          inputCity={inputCity}
+          setInputCity={setInputCity}
+          onSubmit={handleSubmit}
+        />
       </header>
 
       <h2>Pronóstico para {city}</h2>
@@ -70,4 +67,4 @@ function App() {
   );
 }
 
-export default App;
+export default App

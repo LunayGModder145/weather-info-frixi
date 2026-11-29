@@ -26,6 +26,7 @@ header h1 {
   padding-bottom: 0.15rem;
   margin-bottom: 1.25rem;
   background: linear-gradient(90deg, #38bdf8, #818cf8);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -92,8 +93,8 @@ header h1 {
 
 .weather-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-  gap: 1.15rem;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
   margin-top: 1rem;
 }
 
@@ -135,4 +136,16 @@ header h1 {
   font-size: 0.85rem;
   color: #cbd5e1;
   text-transform: capitalize;
+}
+
+@media (max-width: 900px) {
+  .weather-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .weather-list {
+    grid-template-columns: 1fr;
+  }
 }
