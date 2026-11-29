@@ -1,16 +1,25 @@
-# React + Vite
+# Weather Info by Leo_Frixi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con **React** y **Vite** para consultar el pronóstico meteorológico por ciudad usando la API de **OpenWeatherMap**.
 
-Currently, two official plugins are available:
+## Tecnologías utilizadas:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React (`useState`, `useEffect`)
+- Vite
+- CSS3
+- OpenWeatherMap API (5 day / 3 hour forecast)
 
-## React Compiler
+## Instalación y uso:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clona el repositorio e instala las dependencias:
+   git clone [https://github.com/LunayGModder145/weather-info-frixi.git](https://github.com/LunayGModder145/weather-info-frixi.git)
+   cd weather-info-frixi
+   npm install
 
-## Expanding the ESLint configuration
+2. Crea un archivo .env en la raíz del proyecto a partir de .env_example y añade tu API key de OpenWeatherMap incluyendo lo siguiente:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+VITE_WEATHER_API_KEY=tu_api_key_aqui
+
+3. Inicia el servidor de desarrollo con este comando:
+
+npm run dev
